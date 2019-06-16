@@ -1,7 +1,6 @@
-# Svelte 中文文档翻译小组
-
-文档翻译相关规范见：[文档翻译规范](https://github.com/sveltejs-cn/svelte-cn/wiki/%E6%96%87%E6%A1%A3%E7%BF%BB%E8%AF%91%E8%A7%84%E8%8C%83)
-gitbook 相关规范见：[gitbook 常用编写规范](https://github.com/sveltejs-cn/svelte-cn/wiki/gitbook-%E5%B8%B8%E7%94%A8%E7%BC%96%E5%86%99%E8%A7%84%E8%8C%83)
+# Svelte 中文文档翻译
+- 文档翻译相关规范见：[文档翻译规范](https://github.com/sveltejs-cn/svelte-cn/wiki/%E6%96%87%E6%A1%A3%E7%BF%BB%E8%AF%91%E8%A7%84%E8%8C%83)
+- gitbook 相关规范见：[gitbook 常用编写规范](https://github.com/sveltejs-cn/svelte-cn/wiki/gitbook-%E5%B8%B8%E7%94%A8%E7%BC%96%E5%86%99%E8%A7%84%E8%8C%83)
 
 ## 校对流程
 For 校对的同学:
