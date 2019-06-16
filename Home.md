@@ -18,3 +18,6 @@ For 校对的同学:
 - 英文与中文之间需要用空格隔开：
   - ✅通常你不会与 Svelte 编译器打交道
   - ❌通常你不会与Svelte编译器打交道
+
+## 计算机英语词汇参考
+[https://blog.csdn.net/a1282782486/article/details/69220236](https://blog.csdn.net/a1282782486/article/details/69220236)
